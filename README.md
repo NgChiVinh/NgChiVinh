@@ -1,4 +1,4 @@
-# Ngô Chí Vĩnh
+# Vinh Ngo
 
 AI Engineer focused on LLM applications that are measured, tested and deployed, not just demos.
 Software engineering background (React, MERN stack), now building LLM and RAG systems with a DevOps mindset.
