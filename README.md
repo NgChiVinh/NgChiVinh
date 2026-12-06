@@ -23,4 +23,4 @@ Software engineering background (React, MERN stack), now building LLM and RAG sy
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ch%C3%AD-v%C4%A9nh-ng%C3%B4-b054ba415/)
+[LinkedIn](https://www.linkedin.com/in/vinh-ngo-ai/)
