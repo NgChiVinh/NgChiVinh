@@ -5,7 +5,7 @@ Software engineering background (React, MERN stack), now building LLM and RAG sy
 
 ## Currently
 
-- Completing the AI Practical Talent Development Program at VinUniversity (Vingroup), Nov 2026 - Jan 2027
+- Trainee in the Vingroup AI Practical Talent Development Program (delivered by VinUniversity), Nov 2026 - Jan 2027
 - Owner of AI and DevOps for a Labor Law & Company Policy RAG Chatbot
   - Self-improving release loop: RAGAS evaluation -> optimization agent -> held-out gate -> human approval -> apply -> rollback
   - Stack: FastAPI, Next.js, PostgreSQL + pgvector, bge-m3, OpenAI API, Docker on a VPS
@@ -23,4 +23,4 @@ Software engineering background (React, MERN stack), now building LLM and RAG sy
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/vinh-ngo-ai/)
+[LinkedIn](https://www.linkedin.com/in/ngochivinh/)
